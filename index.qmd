@@ -1,0 +1,45 @@
+---
+pagetitle: Finnish Society for Bioinformatics slides
+format:
+  html:
+    theme: none
+    page-layout: custom
+    title-block-style: none
+    toc: false
+    embed-resources: true
+    minimal: true
+    include-in-header:
+      text: |
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <style>
+          body { margin: 0; font-family: system-ui, sans-serif; background: #f4f6fa; }
+          header { background: #002F6C; padding: 2.5rem 1rem; text-align: center; }
+          header img { width: min(360px, 80%); }
+          h1 { margin: 1rem 0 0; color: #fff; font-size: 1.6rem; font-weight: 600; }
+          main { max-width: 56rem; margin: 2rem auto; padding: 0 1rem;
+                 display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); }
+          a { padding: 1.5rem; background: #fff; color: #002F6C; font-weight: 600;
+              text-decoration: none; border-top: 4px solid #002F6C; border-radius: 8px;
+              box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+          small { display: block; margin-top: .4rem; font-weight: 400; color: #555; }
+          a:hover { box-shadow: 0 4px 12px rgba(0,0,0,.2); }
+        </style>
+execute:
+  echo: false
+---
+
+```{r}
+#| output: asis
+decks <- sort(list.files("slides", pattern = "\\.qmd$"))
+cards <- vapply(decks, function(f) {
+  meta <- rmarkdown::yaml_front_matter(file.path("slides", f))
+  name <- sub("\\.qmd$", "", f)
+  # pagetitle is plain text, for decks whose title is an image (logo)
+  title <- if (!is.null(meta$pagetitle)) meta$pagetitle else if (!is.null(meta$title)) meta$title else name
+  sub <- if (!is.null(meta$subtitle)) sprintf("<small>%s</small>", meta$subtitle) else ""
+  date <- if (!is.null(meta$date)) sprintf("<small>%s</small>", format(as.Date(meta$date), "%d %B %Y")) else ""
+  sprintf('<a href="slides/%s.html">%s%s%s</a>', name, title, sub, date)
+}, character(1))
+cat('<header><img src="assets/bioinfo-inverse.svg" alt="Finnish Society for Bioinformatics"><h1>Slides</h1></header>\n',
+    '<main>', paste(cards, collapse = "\n"), '</main>')
+```

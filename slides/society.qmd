@@ -1,5 +1,6 @@
 ---
 title: "![](../assets/bioinfo-inverse.svg){width=60% fig-alt='Finnish Society for Bioinformatics'}"
+pagetitle: "Finnish Society for Bioinformatics"
 subtitle: "Bioinformatiikan seura"
 format:
   revealjs:
