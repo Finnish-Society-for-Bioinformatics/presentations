@@ -1,0 +1,24 @@
+/*-- scss:defaults --*/
+// Brand colours from the 2026 logo: Finnish flag blue (Pantone 294 C) and white.
+$blue: #002F6C;
+$white: #FFFFFF;
+
+$body-bg: $white;
+$body-color: #1b2a3a;
+$link-color: $blue;
+$presentation-heading-color: $blue;
+$presentation-heading-font-weight: 600;
+$font-family-sans-serif: "Jura", "Helvetica Neue", Arial, sans-serif;
+
+/*-- scss:rules --*/
+.reveal .slide-logo { max-height: 3rem !important; }
+.reveal .footer { color: $blue; }
+.reveal .slide-number { color: $blue; }
+
+// Title and section slides: white on blue, as in the inverse logo.
+.reveal .title-slide, .reveal section.section-slide { color: $white; }
+.reveal .title-slide h1, .reveal .title-slide .subtitle,
+.reveal .title-slide .author, .reveal .title-slide .date { color: $white; }
+.reveal .title-slide .quarto-title-logo { max-width: 22rem; }
+
+.reveal .qr-label { display: block; text-align: center; font-size: 0.7em; line-height: 36px; color: $blue; }

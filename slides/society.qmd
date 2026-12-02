@@ -1,0 +1,80 @@
+---
+title: "![](../assets/bioinfo-inverse.svg){width=60% fig-alt='Finnish Society for Bioinformatics'}"
+subtitle: "Bioinformatiikan seura"
+format:
+  revealjs:
+    logo: false
+    title-slide-attributes:
+      data-background-color: "#002F6C"
+---
+
+```{r}
+#| include: false
+library(qrcode)
+qr <- function(url) {
+  par(mar = c(0, 0, 0, 0))
+  qr_code(url) |> plot()
+}
+```
+
+## Who we are
+
+A community for everyone interested in bioinformatics in Finland:
+
+- BSc and MSc students
+- Doctoral researchers
+- Researchers and professors
+- People working in industry
+- Anyone curious about bioinformatics
+
+## Events
+
+- **Bioinformatics Day** (main event): Tampere, 14.5.2027
+- **BioBeer**: casual get-togethers in Helsinki, Turku, Oulu and Tampere (and other places)
+- **Webinars**: online talks, open to everyone
+- **Seminars and networking events**: scientific talks, discussions and meeting others in the field
+
+## CompLifeSci Gala
+
+Organised by CompLifeSci and the Finnish Society for Bioinformatics
+
+- **When:** Monday 7 December 2026, 18:00-23:00
+- **Where:** Circus event space, Electrocity rooftop, Tykistökatu 4, 20520 Turku
+- **Price:** free of charge for members
+- **Programme:** short presentations, then a casual get-together with food and drinks
+
+## How to join
+
+- **Join our events**: the easiest and most important way to be part of the community
+- **Become a member**: support the society and its activities
+
+Everyone is welcome, member or not.
+
+## Follow us
+
+::: {.columns}
+::: {.column width="55%"}
+<a href="https://www.linkedin.com/company/finnish-society-for-bioinformatics" style="display:flex;align-items:center;justify-content:center;gap:0.3em;font-size:0.7em"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" height="36" style="flex:none;margin:0" fill="#0A66C2" aria-label="LinkedIn"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span>finnish-society-for-bioinformatics</span></a>
+
+```{r}
+#| fig-width: 2.5
+#| fig-height: 2.5
+#| fig-align: center
+qr("https://www.linkedin.com/company/finnish-society-for-bioinformatics")
+```
+:::
+::: {.column width="45%"}
+[<https://bioinf.fi>]{.qr-label}
+
+```{r}
+#| fig-width: 2.5
+#| fig-height: 2.5
+#| fig-align: center
+qr("https://bioinf.fi")
+```
+:::
+:::
+
+# {background-color="#002F6C" .center}
+
+![](../assets/bioinfo-inverse.svg){width=60% fig-alt="Finnish Society for Bioinformatics"}
