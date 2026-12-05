@@ -1,6 +1,5 @@
 ---
 pagetitle: "CompLifeSci Gala 2026 - networking loop"
-subtitle: "Runs automatically during the networking session"
 format:
   revealjs:
     footer: Finnish Society for Bioinformatics · bioinf.fi

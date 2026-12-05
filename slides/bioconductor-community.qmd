@@ -1,6 +1,5 @@
 ---
 pagetitle: "Finnish Bioconductor Community"
-subtitle: "About 4 minutes"
 format:
   revealjs:
     footer: Finnish Bioconductor Community
