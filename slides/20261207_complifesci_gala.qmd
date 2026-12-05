@@ -1,0 +1,134 @@
+---
+pagetitle: "CompLifeSci Gala 2026"
+subtitle: "Programme"
+format:
+  revealjs:
+    footer: CompLifeSci Gala 2026
+---
+
+## CompLifeSci Gala 2026 {.light background-color="#FFFFFF"}
+
+::: {.columns .logos}
+::: {.column width="50%"}
+![](../assets/bioinfo.svg){width=90% fig-alt="Finnish Society for Bioinformatics"}
+:::
+::: {.column width="50%"}
+![](../assets/complifesci.svg){width=90% fig-alt="CompLifeSci BioCity Turku"}
+:::
+:::
+
+## Event details {.center}
+
+- **When:** Monday 7 December 2026, 18:00-23:00
+- **Where:** Circus event space, Electrocity rooftop, Tykistökatu 4, 20520 Turku
+- Organised by CompLifeSci and the Finnish Society for Bioinformatics
+
+## Overall programme
+
+| Time | Programme |
+|:-----|:----------|
+| 18:00 | Doors open |
+| 18:15 | Short presentations |
+| 20:00 | Pizza |
+| after pizza | Networking (sauna if you want to go) |
+| 23:00 | End of the evening |
+
+## Presentations {.compact}
+
+| Time | Title | Speaker |
+|:-----|:------|:--------|
+| 18:20 | Finnish Society for Bioinformatics | Elisabeth Putri |
+| 18:30 | Finnish Bioconductor Community | Tuomas Borman |
+| 18:40 | Integrating Computational Systems Biology and Biomedical Informatics for Clinical Decision Support: Investigating Shared Molecular Signatures in Severe COVID-19, ARDS and Cancer | Rajarshi Ray |
+| 18:50 | Integrating Computational Systems Biology and Biomedical Informatics for Clinical Decision Support: Investigating Shared Molecular Signatures in Severe COVID-19, ARDS and Cancer | Yunseon Lee |
+| 19:00 | Microbiome (title to be announced) | Nitin |
+| 19:10 | PBPK modeling: Simulating drug movement in virtual humans | Anne Filppula |
+| 19:20 | Reproducible environments with nix and rix | Artur Sannikov |
+| 19:30 | Title to be announced | Muluh Geraldson |
+| 19:40 | Open-source instrument control at core facilities | Michael Courtney |
+| 19:50 | CompLifeSci: The rise and fall | Leo Lahti |
+
+: {tbl-colwidths="[8,67,25]"}
+
+*Chair: Teemu Daniel Laajala · talks 5 min + questions*
+
+## Finnish Society for Bioinformatics {.speaker background-color="#002F6C"}
+
+::: {.speaker-name}
+Elisabeth Putri
+:::
+
+## Finnish Bioconductor Community {.speaker background-color="#002F6C"}
+
+::: {.speaker-name}
+Tuomas Borman
+:::
+
+## Integrating Computational Systems Biology and Biomedical Informatics for Clinical Decision Support: Investigating Shared Molecular Signatures in Severe COVID-19, ARDS and Cancer {.speaker .long-title background-color="#002F6C"}
+
+::: {.speaker-name}
+Rajarshi Ray
+:::
+
+## Integrating Computational Systems Biology and Biomedical Informatics for Clinical Decision Support: Investigating Shared Molecular Signatures in Severe COVID-19, ARDS and Cancer {.speaker .long-title background-color="#002F6C"}
+
+::: {.speaker-name}
+Yunseon Lee
+:::
+
+## Microbiome (title to be announced) {.speaker background-color="#002F6C"}
+
+::: {.speaker-name}
+Nitin
+:::
+
+## PBPK modeling: Simulating drug movement in virtual humans {.speaker background-color="#002F6C"}
+
+::: {.speaker-name}
+Anne Filppula
+:::
+
+## Reproducible environments with nix and rix {.speaker background-color="#002F6C"}
+
+::: {.speaker-name}
+Artur Sannikov
+:::
+
+## Title to be announced {.speaker background-color="#002F6C"}
+
+::: {.speaker-name}
+Muluh Geraldson
+:::
+
+## Open-source instrument control at core facilities {.speaker background-color="#002F6C"}
+
+::: {.speaker-name}
+Michael Courtney
+:::
+
+## CompLifeSci: The rise and fall {.speaker background-color="#002F6C"}
+
+::: {.speaker-name}
+Leo Lahti
+:::
+
+![](../assets/phoenix.png){.phoenix fig-alt="Phoenix rising from flames, 1583 woodcut"}
+
+::: {.speaker-credit}
+Phoenix, 1583 (Wikimedia Commons)
+:::
+
+## Enjoy the evening! {.center}
+
+Pizza at 20:00, then networking (sauna if you want to go).
+
+## {.light background-color="#FFFFFF"}
+
+::: {.columns .logos}
+::: {.column width="50%"}
+![](../assets/bioinfo.svg){width=90% fig-alt="Finnish Society for Bioinformatics"}
+:::
+::: {.column width="50%"}
+![](../assets/complifesci.svg){width=90% fig-alt="CompLifeSci BioCity Turku"}
+:::
+:::

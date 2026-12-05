@@ -1,0 +1,133 @@
+---
+pagetitle: "CompLifeSci Gala 2026 - networking loop"
+subtitle: "Runs automatically during the networking session"
+format:
+  revealjs:
+    footer: Finnish Society for Bioinformatics · bioinf.fi
+    auto-slide: 15000
+    auto-slide-stoppable: false
+    loop: true
+    controls: false
+    progress: false
+    slide-number: false
+    transition: fade
+    hide-inactive-cursor: true
+    menu: false
+---
+
+```{r}
+#| include: false
+library(qrcode)
+qr <- function(url) {
+  par(mar = c(0, 0, 0, 0))
+  qr_code(url) |> plot()
+}
+```
+
+## {.light background-color="#FFFFFF"}
+
+![](../assets/bioinfo.svg){width=55% fig-alt="Finnish Society for Bioinformatics"}
+
+For everyone interested in bioinformatics
+
+[bioinf.fi]{style="font-weight:600"}
+
+## {.poster data-autoslide="25000"}
+
+![](../assets/bioinformatics-day-2027.jpg){.r-stretch fig-alt="Save the date: Bioinformatics Day 2027, Friday 14.5.2027, Tampere"}
+
+## {.poster data-autoslide="20000"}
+
+![](../assets/biobeer.png){.r-stretch fig-alt="BioBeer: Meet. Connect. Talk Bioinformatics and beyond."}
+
+**Next: Friday 8 January 2027** · Proffan Kellari, Turku
+
+## {.poster data-autoslide="15000"}
+
+![](../assets/webinar.png){.r-stretch fig-alt="Bioinformatics Webinar: Exploring and Sharing Research"}
+
+**Next: Thursday 7 January 2027, 14:00**
+
+## Join us
+
+::: {.cards}
+::: {.card}
+::: {.card-title}
+Join the events
+:::
+
+For everyone, members or not
+:::
+::: {.card}
+::: {.card-title}
+Become a member
+:::
+
+Support the society
+:::
+::: {.card}
+::: {.card-title}
+Join the local committee
+:::
+
+Help us organise events
+:::
+:::
+
+```{r}
+#| fig-width: 1.8
+#| fig-height: 1.8
+#| fig-align: center
+qr("https://bioinf.fi")
+```
+
+::: {.qr-label}
+**bioinf.fi**
+:::
+
+## Finnish Bioconductor community {data-autoslide="20000"}
+
+::: {.columns}
+::: {.column width="58%"}
+[![](../assets/bioc-community-map.png){fig-alt="Map of Bioconductor people in Finland"}](https://bioinf.fi/pages/communities/bioconductor.html)
+:::
+::: {.column width="42%"}
+![](../assets/bioconductor.svg){width=90% fig-alt="Bioconductor logo"}
+
+**Add yourself to the map**
+
+```{r}
+#| fig-width: 1.9
+#| fig-height: 1.9
+#| fig-align: center
+qr("https://bioinf.fi/pages/communities/bioconductor.html")
+```
+
+[bioinf.fi/pages/communities/bioconductor.html]{.qr-label style="font-size:0.45em;line-height:1.2"}
+:::
+:::
+
+## Follow us
+
+::: {.columns}
+::: {.column width="55%"}
+<a href="https://www.linkedin.com/company/finnish-society-for-bioinformatics" style="display:flex;align-items:center;justify-content:center;gap:0.3em;font-size:0.7em"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" height="36" style="flex:none;margin:0" fill="#0A66C2" aria-label="LinkedIn"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span>finnish-society-for-bioinformatics</span></a>
+
+```{r}
+#| fig-width: 2.5
+#| fig-height: 2.5
+#| fig-align: center
+qr("https://www.linkedin.com/company/finnish-society-for-bioinformatics")
+```
+:::
+::: {.column width="45%"}
+[<https://bioinf.fi>]{.qr-label}
+
+```{r}
+#| fig-width: 2.5
+#| fig-height: 2.5
+#| fig-align: center
+qr("https://bioinf.fi")
+```
+:::
+:::

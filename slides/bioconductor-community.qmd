@@ -1,0 +1,135 @@
+---
+pagetitle: "Finnish Bioconductor Community"
+subtitle: "About 4 minutes"
+format:
+  revealjs:
+    footer: Finnish Bioconductor Community
+---
+
+```{r}
+#| include: false
+library(qrcode)
+qr <- function(url) {
+  par(mar = c(0, 0, 0, 0))
+  qr_code(url) |> plot()
+}
+```
+
+## Finnish Bioconductor Community {.light background-color="#FFFFFF"}
+
+![](../assets/bioconductor.svg){width=45% fig-alt="Bioconductor logo"}
+
+::: notes
+Title slide, about 10 seconds. Total talk: about 4 minutes, 7 content slides.
+:::
+
+## What is Bioconductor?
+
+- **Open-source, open-development** project, started in **2001**
+- R packages for biological data: genomics, single-cell, proteomics, metabolomics, microbiome
+- Used by researchers all over the world
+
+::: notes
+About 25 seconds. Keep it short: the point of the talk is that Bioconductor is growing.
+:::
+
+## More and more packages
+
+**From 227 to 2,454 software packages** since 2009
+
+![](../assets/bioc-growth-packages.png){fig-alt="Bar chart of the number of Bioconductor software packages per year, growing steadily from 227 in 2009 to 2,454 in 2026." .r-stretch}
+
+::: notes
+About 35 seconds. More than ten times as many packages as in 2009, and the growth has not slowed down. Count: software packages with downloads in the year, from the Bioconductor download statistics.
+:::
+
+## More and more use
+
+**From 2.7 million to 122 million downloads a year**
+
+![](../assets/bioc-growth-downloads.png){fig-alt="Bar chart of Bioconductor downloads per year in millions, from 2.7 million in 2009 to 122.5 million in 2026 (January to November), with the steepest rise in the last two years." .r-stretch}
+
+::: {.chart-note}
+2026: January to November
+:::
+
+::: notes
+About 35 seconds. More packages, and many more people using them. 2026 is not a full year yet. Source: Bioconductor download statistics.
+:::
+
+## The community drives growth
+
+- The growth comes from people who **share code, teach and meet**: training and workshops, community support, conferences
+- Known for R packages, but development happens also in **Python, Julia, Rust** and more
+
+::: notes
+About 35 seconds. The software is the visible part, the community is what keeps it growing. It is not only R: people bring in tools and ideas from other languages.
+:::
+
+## EuroBioC2026 was in Turku
+
+::: {.columns}
+::: {.column width="35%"}
+![](../assets/eurobioc2026.png){fig-alt="EuroBioC2026 logo"}
+:::
+::: {.column width="65%"}
+European Bioconductor Conference, June 2026
+
+::: {.stats}
+::: {.stat}
+**147**<br>attendees in person
+:::
+::: {.stat}
+**23**<br>countries
+:::
+::: {.stat}
+**25**<br>speakers
+:::
+::: {.stat}
+**68**<br>posters
+:::
+:::
+:::
+:::
+
+::: notes
+About 40 seconds. The European Bioconductor Conference came to Turku. Numbers are from the conference web site.
+:::
+
+## Finnish Bioconductor Community
+
+The Finnish Society for Bioinformatics is **officially partnering with Bioconductor** to grow the Finnish community.
+
+- Plans for **Bioconductor events**, such as hackathons
+- Bioconductor Community meeting at **Bioinformatics Day**, Tampere, 14.5.2027
+- Everyone is welcome, from first-time users to package maintainers
+
+::: notes
+About 50 seconds. The society is an official partner. Events are being planned; the community meeting at Bioinformatics Day 2027 is already decided.
+:::
+
+## Put yourself on the map
+
+::: {.columns}
+::: {.column width="58%"}
+![](../assets/bioc-community-map.png){fig-alt="Map of Bioconductor people in Finland"}
+:::
+::: {.column width="42%"}
+Bioconductor user or developer in Finland? **Add yourself to the map.** No membership needed.
+
+::: {.qr-label}
+bioinf.fi/pages/communities/bioconductor.html
+:::
+
+```{r}
+#| fig-width: 2.4
+#| fig-height: 2.4
+#| fig-align: center
+qr("https://bioinf.fi/pages/communities/bioconductor.html")
+```
+:::
+:::
+
+::: notes
+About 40 seconds. Scan the QR code, open an issue to add yourself. Only the city is shown on the map. Close: come to BioBeer and the events.
+:::

@@ -22,3 +22,42 @@ $font-family-sans-serif: "Jura", "Helvetica Neue", Arial, sans-serif;
 .reveal .title-slide .quarto-title-logo { max-width: 22rem; }
 
 .reveal .qr-label { display: block; text-align: center; font-size: 0.7em; line-height: 36px; color: $blue; }
+
+// Speaker title slides: white on blue, title, speaker name and time.
+.reveal section.speaker { color: $white; text-align: center; }
+.reveal section.speaker h2 { color: $white; font-size: 1.9em; line-height: 1.25; }
+.reveal section.speaker.long-title h2 { font-size: 1.2em; }
+.reveal section.speaker .speaker-name { font-size: 1.4em; font-weight: 600; margin-top: 1.2em; }
+
+.reveal .logos { align-items: center; }
+.reveal .logos img { margin: 0 auto; display: block; }
+.reveal section.light, .reveal section.light h2 { color: $blue; text-align: center; }
+.reveal .slides section.light h2 { font-size: 1.6em !important; }
+.reveal section.compact table { font-size: 0.45em; width: 100%; margin: 0 auto; } .reveal section.compact table td, .reveal section.compact table th { padding: 0.1em 0.5em; } .reveal section.compact p { font-size: 0.6em; }
+.reveal section.compact table { font-size: 0.45em; width: 100%; margin: 0 auto; } .reveal section.compact table td, .reveal section.compact table th { padding: 0.1em 0.5em; } .reveal section.compact p { font-size: 0.6em; }
+
+// Phoenix woodcut is black on transparent: invert to white on the blue slide.
+.reveal section.speaker img.phoenix { max-height: 330px; margin: 0.4em auto 0; filter: invert(1); }
+.reveal section.speaker .speaker-credit { font-size: 0.4em; opacity: 0.7; }
+
+.reveal .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6em; margin-top: 0.8em; }
+.reveal .stats .stat { background: #eef2f8; border-radius: 8px; padding: 0.4em; text-align: center; font-size: 0.7em; line-height: 1.2; }
+.reveal .stats .stat strong { font-size: 2em; color: $blue; }
+.reveal .chart-note { font-size: 0.5em; opacity: 0.7; text-align: center; margin-top: -0.5em; }
+.reveal .chart-note { font-size: 0.5em; opacity: 0.7; text-align: center; margin-top: -0.5em; }
+
+.reveal .stats.one { grid-template-columns: 1fr; margin-top: 0; }
+.reveal .stats.one .stat { font-size: 1em; padding: 0.8em; }
+
+.reveal .stats.big { grid-template-columns: 1fr 1fr; margin: 0.4em 0 1em; }
+.reveal .stats.big .stat { font-size: 1.1em; padding: 1em; }
+.reveal .growth img { max-height: 400px; width: auto; display: block; margin: 0 auto; }
+.reveal section.poster { text-align: center; } .reveal section.poster img { margin: 0 auto; display: block; }
+.reveal section.poster img { max-height: 560px; width: auto; }
+
+// Three equal cards (Join us slide).
+.reveal .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6em; margin-top: 0.4em; }
+.reveal .cards .card { background: #eef2f8; border-radius: 12px; padding: 0.6em 0.5em; text-align: center; display: flex; flex-direction: column; align-items: center; min-height: 4.6em; }
+.reveal .cards .card .card-title { font-size: 1.2em; line-height: 1.15; margin: 0 0 0.5em; min-height: 2.3em; font-weight: 600; color: $blue; display: flex; align-items: center; justify-content: center; }
+.reveal .cards .card p { font-size: 0.75em; margin: 0.3em 0; }
+.reveal .cards .card img { max-height: 3.4em; margin: 0; }
