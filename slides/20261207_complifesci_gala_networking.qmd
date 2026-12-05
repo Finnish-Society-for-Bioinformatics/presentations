@@ -102,7 +102,7 @@ qr("https://bioinf.fi")
 qr("https://bioinf.fi/pages/communities/bioconductor.html")
 ```
 
-[bioinf.fi/pages/communities/bioconductor.html]{.qr-label style="font-size:0.45em;line-height:1.2"}
+[[bioinf.fi/pages/communities/bioconductor.html](https://bioinf.fi/pages/communities/bioconductor.html){target="_blank" rel="noopener"}]{.qr-label style="font-size:0.45em;line-height:1.2"}
 :::
 :::
 

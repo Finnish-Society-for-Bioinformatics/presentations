@@ -117,7 +117,7 @@ About 50 seconds. The society is an official partner. Events are being planned; 
 Bioconductor user or developer in Finland? **Add yourself to the map.** No membership needed.
 
 ::: {.qr-label}
-bioinf.fi/pages/communities/bioconductor.html
+[bioinf.fi/pages/communities/bioconductor.html](https://bioinf.fi/pages/communities/bioconductor.html){target="_blank" rel="noopener"}
 :::
 
 ```{r}
