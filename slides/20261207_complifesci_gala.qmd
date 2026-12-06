@@ -94,10 +94,10 @@ Anne Filppula
 Artur Sannikov
 :::
 
-## Title to be announced {.speaker background-color="#002F6C"}
+## OmicsBase: AI data science for life science research {.speaker background-color="#002F6C"}
 
 ::: {.speaker-name}
-Muluh Geraldson
+Geraldson Muluh
 :::
 
 ## Open-source instrument control at core facilities {.speaker background-color="#002F6C"}
