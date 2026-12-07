@@ -41,12 +41,12 @@ format:
 | 18:30 | Finnish Bioconductor Community | Tuomas Borman |
 | 18:40 | Integrating Computational Systems Biology and Biomedical Informatics for Clinical Decision Support: Investigating Shared Molecular Signatures in Severe COVID-19, ARDS and Cancer | Rajarshi Ray |
 | 18:50 | Integrating Computational Systems Biology and Biomedical Informatics for Clinical Decision Support: Investigating Shared Molecular Signatures in Severe COVID-19, ARDS and Cancer | Yunseon Lee |
-| 19:00 | Microbiome (title to be announced) | Nitin |
+| 19:00 | Decoding the Gut Microbiome and Early Language Development | Nitin Bayal |
 | 19:10 | PBPK modeling: Simulating drug movement in virtual humans | Anne Filppula |
 | 19:20 | Reproducible environments with nix and rix | Artur Sannikov |
 | 19:30 | OmicsBase: AI data science for life science research | Geraldson Muluh |
 | 19:40 | Open-source instrument control at core facilities | Michael Courtney |
-| 19:50 | CompLifeSci: The rise and fall | Leo Lahti |
+| 19:50 | The rise and fall of CompLifeSci | Leo Lahti |
 
 : {tbl-colwidths="[8,67,25]"}
 
@@ -106,7 +106,7 @@ Geraldson Muluh
 Michael Courtney
 :::
 
-## CompLifeSci: The rise and fall {.speaker background-color="#002F6C"}
+## The rise and fall of CompLifeSci {.speaker background-color="#002F6C"}
 
 ::: {.speaker-name}
 Leo Lahti
