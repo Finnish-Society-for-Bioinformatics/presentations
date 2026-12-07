@@ -47,6 +47,10 @@ For everyone interested in bioinformatics
 
 **Next: Thursday 7 January 2027, 14:00**
 
+## {.poster data-autoslide="25000"}
+
+![](../assets/microbiome-hackathon.png){.r-stretch fig-alt="Hackathon: Microbiome Science Hangout & Multi-Omics continues. Monday 14 December 2026, 12:30-20:00, Medisiina D, Turku."}
+
 ## Join us
 
 ::: {.cards}

@@ -107,6 +107,14 @@ The Finnish Society for Bioinformatics is **officially partnering with Bioconduc
 About 50 seconds. The society is an official partner. Events are being planned; the community meeting at Bioinformatics Day 2027 is already decided.
 :::
 
+## {.poster}
+
+![](../assets/microbiome-hackathon.png){.r-stretch fig-alt="Hackathon: Microbiome Science Hangout & Multi-Omics continues. Monday 14 December 2026, 12:30-20:00, Medisiina D, Turku. From sample collection to publication-ready figures with Bioconductor (OMA)."}
+
+::: notes
+About 20 seconds. Next week, Monday 14 December, Medisiina D: a microbiome hackathon from sample collection to analysis, with a hands-on session on Bioconductor (OMA, mia). Everyone welcome.
+:::
+
 ## Put yourself on the map
 
 ::: {.columns}
